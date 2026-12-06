@@ -347,7 +347,8 @@ Each image below shows the query and its result for one concept. Question number
    ```
 2. Open **MySQL Workbench** and connect to your server.
 3. Open `Employee_Management_Sql_Project.sql` using **File → Open SQL Script**.
-4. Run the whole script with **Ctrl + Shift + Enter**, or a single query with **Ctrl + Enter**.
+4. Run the whole base script with **Ctrl + Shift + Enter**, or a single query with **Ctrl + Enter**.
+5. After the base script completes, open `Advanced_Workforce_Analytics.sql` and run it to execute Q51–Q68 and create the reporting views.
 
 > ⚠️ The script starts with `DROP TABLE IF EXISTS`, so it deletes and recreates the `employees` and `departments` tables each time you run it. Do not run it on a database that holds important data.
 
