@@ -3,7 +3,7 @@
 A business-focused SQL project analyzing employee and department data to uncover salary trends, workforce distribution, and department-level insights using MySQL. The project demonstrates practical data querying, analysis, and reporting to support data-driven business decisions.
 
 ![MySQL](https://img.shields.io/badge/Database-MySQL%208.4.13-blue)
-![Questions](https://img.shields.io/badge/Questions-50-green)
+![Questions](https://img.shields.io/badge/SQL_Questions-68-green)
 ![Level](https://img.shields.io/badge/Level-Easy%20to%20Advanced-orange)
 
 ---
@@ -14,6 +14,7 @@ A business-focused SQL project analyzing employee and department data to uncover
 - [Objectives](#-objectives)
 - [Dataset and Schema](#-dataset-and-schema)
 - [Business Questions Answered](#-business-questions-answered)
+- [Advanced Analytics Extension](#-advanced-analytics-extension)
 - [Key Findings](#-key-findings)
 - [Business Recommendations](#-business-recommendations)
 - [SQL Skills Demonstrated](#-sql-skills-demonstrated)
@@ -77,7 +78,7 @@ departments (1) ────────< (many) employees
  department_id                    department_id
 ```
 
-> Operations has no employees. This is intentional, so that `RIGHT JOIN` and `FULL OUTER JOIN` questions show NULL values.
+> Operations has no employees. This intentionally demonstrates unmatched department rows in `RIGHT JOIN` / `FULL OUTER JOIN`-style results. The sample `employees` data has no NULL `department_id`, so Q12 correctly returns zero rows.
 
 ---
 
@@ -162,6 +163,26 @@ These suggestions are based on the sample data and are meant to show how SQL res
 
 ---
 
+## 🚀 Advanced Analytics Extension
+
+The repository now also includes **18 additional SQL analysis and reporting questions (Q51–Q68)** in [`Advanced_Workforce_Analytics.sql`](./Advanced_Workforce_Analytics.sql).
+
+This second script builds on the original two-table dataset and adds practical analyst-style work:
+
+| Focus | What it demonstrates |
+|---|---|
+| Data quality | Duplicate-key checks, missing-value checks, unmatched foreign keys |
+| CTEs | Department KPIs, payroll share, above-department-average salary |
+| Window functions | LAG, DENSE_RANK, payroll contribution and cumulative payroll |
+| Reusable reporting | Department KPI and employee salary-band views |
+| Management analysis | City salary comparisons, empty departments, top earners by department |
+
+**Run order:** Execute `Employee_Management_Sql_Project.sql` first, then `Advanced_Workforce_Analytics.sql`.
+
+The dataset remains a small, transparent sample of 15 employees. It is intended to demonstrate SQL techniques and business reasoning—not to claim production-scale analysis.
+
+---
+
 ## 🧠 SQL Skills Demonstrated
 
 - Filtering and sorting: `WHERE`, `AND`, `IN`, `BETWEEN`, `LIKE`, `IS NULL`, `ORDER BY`, `LIMIT`
@@ -170,7 +191,10 @@ These suggestions are based on the sample data and are meant to show how SQL res
 - Subqueries: single-value and nested
 - Conditional logic with `CASE WHEN`
 - Nth highest salary using nested subqueries and `LIMIT OFFSET`
-- Window functions: `ROW_NUMBER()`, `RANK()`, `DENSE_RANK()` with `PARTITION BY`
+- Window functions: `ROW_NUMBER()`, `RANK()`, `DENSE_RANK()`, `LAG()`, cumulative `SUM() OVER`, and `PARTITION BY`
+- Common Table Expressions (CTEs) for readable multi-step analysis
+- Views for reusable department and employee reporting
+- Data quality checks for duplicates, missing values and unmatched department keys
 
 ---
 
@@ -341,6 +365,7 @@ SELECT VERSION();
 SQL-Employee-Data-Analysis/
 │
 ├── Employee_Management_Sql_Project.sql   # Tables, sample data and 50 queries
+├── Advanced_Workforce_Analytics.sql      # 18 additional queries, CTEs and views
 ├── README.md                             # Project documentation
 └── *.png                                 # 28 sample output images used in this README
 ```
@@ -351,8 +376,9 @@ SQL-Employee-Data-Analysis/
 
 - Add a `FOREIGN KEY` from `employees.department_id` to `departments.department_id`
 - Add more data with duplicate salaries to see the difference between `RANK()` and `DENSE_RANK()`
+- Expand the sample dataset with more varied employee records and validate the updated results
 - Add self-join questions (for example, an employee-manager hierarchy)
-- Add views and stored procedures
+- Add stored procedures and parameterized reporting
 
 ---
 
