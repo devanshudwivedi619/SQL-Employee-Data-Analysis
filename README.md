@@ -181,11 +181,11 @@ Each image below shows the query and its result for one concept. Question number
 
 **Employees table**
 
-![Employees table](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/employees_table.png)
+![Employees table](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/employees_table.png)
 
 **Departments table**
 
-![Departments table](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/departments_table.png)
+![Departments table](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/departments_table.png)
 
 ---
 
@@ -193,39 +193,39 @@ Each image below shows the query and its result for one concept. Question number
 
 **Q2 – WHERE: employees with salary above 25,000**
 
-![WHERE filter](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/employees_filter.png)
+![WHERE filter](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/employees_filter.png)
 
 **Q5 – WHERE with AND: Indore employees earning above 20,000**
 
-![WHERE AND](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/where_and.png)
+![WHERE AND](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/where_and.png)
 
 **Q6 – IN: employees from Indore or Bhopal**
 
-![IN operator](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/in_operator.png)
+![IN operator](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/in_operator.png)
 
 **Q7 – BETWEEN: salary from 20,000 to 40,000**
 
-![BETWEEN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/between.png)
+![BETWEEN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/between.png)
 
 **Q8 – LIKE: names starting with A**
 
-![LIKE](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/like.png)
+![LIKE](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/like.png)
 
 **Q11 – DISTINCT: unique cities**
 
-![DISTINCT](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/distinct.png)
+![DISTINCT](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/distinct.png)
 
 **Q13 – IS NOT NULL: employees with a department**
 
-![IS NOT NULL](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/is_not_null.png)
+![IS NOT NULL](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/is_not_null.png)
 
 **Q15 – ORDER BY and LIMIT: top 5 highest paid employees**
 
-![ORDER BY LIMIT](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/order_by_limit.png)
+![ORDER BY LIMIT](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/order_by_limit.png)
 
 **Q17 – Aggregate function: average salary**
 
-![AVG](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/aggregate_avg.png)
+![AVG](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/aggregate_avg.png)
 
 ---
 
@@ -233,51 +233,51 @@ Each image below shows the query and its result for one concept. Question number
 
 **Q21 – GROUP BY: employees in each city**
 
-![GROUP BY](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/group_by.png)
+![GROUP BY](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/group_by.png)
 
 **Q24 – HAVING: cities with more than 2 employees**
 
-![HAVING](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/having.png)
+![HAVING](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/having.png)
 
 **Q26 – INNER JOIN: employee with department name**
 
-![INNER JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/inner_join.png)
+![INNER JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/inner_join.png)
 
 **Q28 – INNER JOIN with ORDER BY: highest salary first**
 
-![JOIN with ORDER BY](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/join_output.png)
+![JOIN with ORDER BY](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/join_output.png)
 
 **Q31 – LEFT JOIN: all employees with their department**
 
-![LEFT JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/left_join.png)
+![LEFT JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/left_join.png)
 
 **Q32 – RIGHT JOIN: all departments with their employees (Operations shows NULL)**
 
-![RIGHT JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/right_join.png)
+![RIGHT JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/right_join.png)
 
 **Q33 – FULL OUTER JOIN equivalent using LEFT JOIN, RIGHT JOIN and UNION**
 
-![FULL OUTER JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/full_outer_join.png)
+![FULL OUTER JOIN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/full_outer_join.png)
 
 **Q30 – UNION: cities and department names in one column**
 
-![UNION](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/union.png)
+![UNION](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/union.png)
 
 **Q34 – Subquery: employees earning above the company average**
 
-![Subquery](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/subquery.png)
+![Subquery](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/subquery.png)
 
 **Q37 – CASE WHEN: salary status of each employee**
 
-![CASE WHEN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/case_when_output.png)
+![CASE WHEN](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/case_when_output.png)
 
 **Q39 – CASE WHEN with GROUP BY: employee count per salary status**
 
-![CASE WHEN count](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/case_count_output.png)
+![CASE WHEN count](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/case_count_output.png)
 
 **Q40 – JOIN with HAVING and subquery: departments above the company average salary**
 
-![Department JOIN HAVING](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/dept_join_having.png)
+![Department JOIN HAVING](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/dept_join_having.png)
 
 ---
 
@@ -285,23 +285,23 @@ Each image below shows the query and its result for one concept. Question number
 
 **Q43 – Second highest salary using nested subqueries**
 
-![Second highest salary](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/second_highest.png)
+![Second highest salary](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/second_highest.png)
 
 **Q46 – ROW_NUMBER(): row number by salary**
 
-![ROW_NUMBER](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/row_number.png)
+![ROW_NUMBER](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/row_number.png)
 
 **Q47 – RANK(): rank by salary**
 
-![RANK](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/rank.png)
+![RANK](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/rank.png)
 
 **Q48 – DENSE_RANK(): dense rank by salary**
 
-![DENSE_RANK](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/dense_rank_output.png)
+![DENSE_RANK](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/dense_rank_output.png)
 
 **Q49 – ROW_NUMBER() with PARTITION BY: top earner in each department**
 
-![Top earner per department](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/screenshots/dept_top_earner_output.png)
+![Top earner per department](https://raw.githubusercontent.com/devanshudwivedi619/SQL-Employee-Data-Analysis/main/dept_top_earner_output.png)
 
 ---
 
@@ -334,7 +334,7 @@ SQL-Employee-Data-Analysis/
 │
 ├── Employee_Management_Sql_Project.sql   # Tables, sample data and 50 queries
 ├── README.md                             # Project documentation
-└── screenshots/                          # Sample output images used in this README
+└── *.png                                 # 28 sample output images used in this README
 ```
 
 ---
