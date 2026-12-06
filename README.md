@@ -2,7 +2,7 @@
 
 A business-focused SQL project analyzing employee and department data to uncover salary trends, workforce distribution, and department-level insights using MySQL. The project demonstrates practical data querying, analysis, and reporting to support data-driven business decisions.
 
-![MySQL](https://img.shields.io/badge/Database-MySQL%208.0%2B-blue)
+![MySQL](https://img.shields.io/badge/Database-MySQL%208.4.13-blue)
 ![Questions](https://img.shields.io/badge/Questions-50-green)
 ![Level](https://img.shields.io/badge/Level-Easy%20to%20Advanced-orange)
 
@@ -17,6 +17,7 @@ A business-focused SQL project analyzing employee and department data to uncover
 - [Key Findings](#-key-findings)
 - [Business Recommendations](#-business-recommendations)
 - [SQL Skills Demonstrated](#-sql-skills-demonstrated)
+- [Tech Stack](#-tech-stack)
 - [Sample Output](#-sample-output)
 - [How to Run](#-how-to-run)
 - [Project Structure](#-project-structure)
@@ -173,6 +174,13 @@ These suggestions are based on the sample data and are meant to show how SQL res
 
 ---
 
+## 🛠️ Tech Stack
+
+- **Database:** MySQL 8.4.13
+- **SQL Editor:** MySQL Workbench 26.10.1
+
+---
+
 ## 🖼️ Sample Output
 
 Each image below shows the query and its result for one concept. Question numbers refer to the SQL file.
@@ -307,7 +315,7 @@ Each image below shows the query and its result for one concept. Question number
 
 ## ▶️ How to Run
 
-**Requirements:** MySQL 8.0 or higher and MySQL Workbench (or any MySQL client). Window functions in Q46 – Q50 need version 8.0+.
+**Requirements:** This project was built and run on **MySQL 8.4.13** with **MySQL Workbench 26.10.1**. Any MySQL 8.0 or higher server works, because the window functions in Q46 – Q50 need version 8.0+.
 
 1. Clone the repository:
    ```bash
